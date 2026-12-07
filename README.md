@@ -1,8 +1,10 @@
 # Sanjeev
 
-平时写代码、做小工具。
+我追求真、美与自由。不愿接受廉价的解释，希望事物经得起事实、逻辑和时间的检验。
 
-个人博客「[无垠 Boundless](https://sanjeev.top)」记录写代码和做工具时遇到的真问题，偶尔写点随笔，也收着一面听过整张的[唱片墙](https://sanjeev.top/albums)。
+美对我不是生活的装饰，而是判断生活值不值得过的一种标准。
+
+我也写代码，做些小工具。个人博客「[无垠 Boundless](https://sanjeev.top)」之外，还收着一面听过整张的[唱片墙](https://sanjeev.top/albums)。
 
 ## 项目
 
@@ -20,4 +22,4 @@
 
 ## 联系
 
-[博客](https://sanjeev.top) · [归档](https://sanjeev.top/archive) · [唱片](https://sanjeev.top/albums) · [RSS](https://sanjeev.top/feed.xml) · [hi@sanjeev.top](mailto:hi@sanjeev.top)
+[博客](https://sanjeev.top) · [唱片](https://sanjeev.top/albums) · [RSS](https://sanjeev.top/feed.xml) · [hi@sanjeev.top](mailto:hi@sanjeev.top)
