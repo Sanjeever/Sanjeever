@@ -4,18 +4,8 @@ English · [中文](README.zh-CN.md)
 
 I write code, keep a [blog](https://sanjeev.top/en/), and listen to [whole albums](https://sanjeev.top/en/albums).
 
-A lot of my projects start with a small inconvenience. I got tired of looking up which process was using port 8080, so I wrote [Port Sentinel](https://github.com/Sanjeever/port_sentinel). I wanted to see how much battery my mouse had left, so I wrote a [little tray app](https://github.com/Sanjeever/g3m-battery).
+Most of my tools start from small daily annoyances. I wrote [Port Sentinel](https://github.com/Sanjeever/port_sentinel) after checking what held port 8080 one too many times, and [G3M Battery](https://github.com/Sanjeever/g3m-battery) to read mouse battery over HID without installing vendor software. A couple grew larger: [TermQuay](https://github.com/Sanjeever/termquay) puts SSH, remote files, and Linux diagnostics in one window, and [InkHeron](https://github.com/Sanjeever/inkheron) is a single-author blog built for Cloudflare.
 
-Some projects grew a little bigger. [TermQuay](https://github.com/Sanjeever/termquay) is a desktop workspace for remote machines. [InkHeron](https://github.com/Sanjeever/inkheron) is a place to write and publish a blog of your own.
+Lately I have been building around AI coding workflows. [Model Confluence](https://github.com/Sanjeever/model-confluence) handles protocol translation and request tracing, while [Codex Deck](https://github.com/Sanjeever/codex-deck) manages Codex CLI accounts and quotas. [Computer MCP](https://github.com/Sanjeever/computer-mcp) and [SSH MCP](https://github.com/Sanjeever/ssh-mcp) give agents access to desktops and remote hosts.
 
-[More projects](https://sanjeev.top/en/projects) · [Writing](https://sanjeev.top/en/archive) · [Email](mailto:hi@sanjeev.top)
-
-<br>
-
-Once, while working on [Computer MCP](https://github.com/Sanjeever/computer-mcp), I asked Codex to draw a postcard for a stranger.
-
-Since you’re here, this one’s for you.
-
-<a href="https://github.com/Sanjeever/computer-mcp/blob/main/docs/usage.md#drawing-a-postcard-in-freeform">
-  <img src="https://raw.githubusercontent.com/Sanjeever/computer-mcp/main/docs/images/freeform-postcard.png" width="420" alt="A lighthouse under an orange moon. May you have light along the way.">
-</a>
+[Projects](https://sanjeev.top/en/projects) · [Writing](https://sanjeev.top/en/archive) · [Email](mailto:hi@sanjeev.top) · [Side B](https://github.com/open-rewind)
