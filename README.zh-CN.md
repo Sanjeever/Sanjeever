@@ -2,10 +2,21 @@
 
 [English](README.md) · 中文
 
-我写代码，在[无垠](https://sanjeev.top/)写字，习惯一整张一整张地[听唱片](https://sanjeev.top/albums)。
+**Sanjeev** 是一名全栈软件工程师，主力使用 Go、TypeScript 和 Java。他习惯从具体的小问题出发，写桌面工具、自托管应用与 AI 编程周边。工作之外，他在个人博客[无垠](https://sanjeev.top/)写字，偏爱王小波杂文的坦荡和卡尔维诺小说的轻盈留白，习惯一整张一整张地听专辑，站内留着一面[唱片墙](https://sanjeev.top/albums)。
 
-手上的工具大多起自具体的小别扭。查了太多次谁占着 8080 端口，写了[端口哨兵](https://github.com/Sanjeever/port_sentinel)；不想为看电量装厂商软件，直接读 HID 做了 [G3M Battery](https://github.com/Sanjeever/g3m-battery)。后来也做了几个大一点的，把 SSH、远端文件和监控放进同一窗口的 [TermQuay](https://github.com/Sanjeever/termquay)，还有跑在自己 Cloudflare 上的单人博客[墨鹭](https://github.com/Sanjeever/inkheron)。
+全栈软件工程师 / 博主
 
-近来重心放在 AI 编程周边。用[模汇](https://github.com/Sanjeever/model-confluence)转换协议并留存请求轨迹，用 [Codex Deck](https://github.com/Sanjeever/codex-deck) 管多账号与额度，再借 [Computer MCP](https://github.com/Sanjeever/computer-mcp) 和 [SSH MCP](https://github.com/Sanjeever/ssh-mcp) 给 Agent 接上桌面与远端主机。
+### 代表项目
 
-[全部项目](https://sanjeev.top/projects) · [文章](https://sanjeev.top/archive) · [邮件](mailto:hi@sanjeev.top) · [Side B](https://github.com/open-rewind)
+- **[TermQuay](https://github.com/Sanjeever/termquay)** · 把 SSH、本地终端、远端文件编辑、Linux 诊断与 RDP 收进同一窗口的桌面工作台。
+- **[端口哨兵](https://github.com/Sanjeever/port_sentinel)** · 跨平台端口与进程管理工具，排查并处理本地端口冲突。
+- **[模汇](https://github.com/Sanjeever/model-confluence)** · 单文件自部署 Go 网关，在三种主流大模型协议间转换并留存请求轨迹。
+- **[Codex Deck](https://github.com/Sanjeever/codex-deck)** · 管理 Codex CLI 多账号、套餐额度与本地会话的桌面客户端。
+- **[Computer MCP](https://github.com/Sanjeever/computer-mcp)** · 通过 stdio MCP 让 AI Agent 操作 Windows 与 macOS 原生桌面应用。
+- **[SSH MCP](https://github.com/Sanjeever/ssh-mcp)** · 通过 stdio MCP 连接多台 SSH 主机，执行命令、读写文本并传输文件。
+- **[G3M Battery](https://github.com/Sanjeever/g3m-battery)** · 不装厂商软件，直连 HID 在 Windows 托盘显示漫步者 G3M Pro 鼠标电量与续航曲线。
+- **[墨鹭](https://github.com/Sanjeever/inkheron)** · 部署在个人 Cloudflare 账号上的单作者双语博客。
+
+更多见[项目页](https://sanjeev.top/projects)，另一面见 [Side B](https://github.com/open-rewind)。
+
+[无垠](https://sanjeev.top/) · [归档](https://sanjeev.top/archive) · [唱片墙](https://sanjeev.top/albums) · [hi@sanjeev.top](mailto:hi@sanjeev.top)
